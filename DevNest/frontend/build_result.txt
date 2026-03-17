@@ -1,0 +1,13 @@
+SUCCESS
+vite v6.2.0 building for production...
+transforming...
+✓ 761 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           0.47 kB │ gzip:   0.30 kB
+dist/assets/landingPage-CY4TQn5Z.png    461.64 kB
+dist/assets/logo-B1oFXUql.png         5,070.11 kB
+dist/assets/error-YIGGHTUv.png        6,653.03 kB
+dist/assets/index-CMXbtDH7.css           96.92 kB │ gzip:  13.65 kB
+dist/assets/index-mB43xL4i.js           641.27 kB │ gzip: 181.76 kB
+✓ built in 3.50s
